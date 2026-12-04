@@ -28,7 +28,3 @@ Me tornar um desenvolvedor completo, unindo a organização da Engenharia de Dad
 - **[TrAI Questions](https://github.com/Eduardo-Borges18/TrAI-Questions)** – Projeto com **Node** e API da OpenAI, levado ao CoDay no Porto Digital; provas geradas e corrigidas por IA.
 - **[Ecos do Labirinto](https://github.com/4ndrewss/jogo-Ecos-do-Labirinto)** – Jogo desenvolvido em **Linguagem C** focado em lógica e estruturas de dados.
 - **[CRUD Restaurante](https://github.com/4ndrewss/Projeto-Crud-FP)** – Sistema de gestão completo em **Python** integrado com **Firebase**.
-
-## 📫 Onde me encontrar
-- [LinkedIn](https://www.linkedin.com/in/aqfs)  
-- [E-mail](mailto:andrewss.queiroz@email.com)
