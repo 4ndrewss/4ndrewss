@@ -24,7 +24,7 @@ Me tornar um desenvolvedor completo, unindo a organização da Engenharia de Dad
 
 ### 📂 Projetos em destaque
 
-- **[Arena Pernambuco](https://github.com/ArchangelLoer/CESAR_Squad16)** – Plataforma de gestão de eventos com **Java + Spring Boot**, check-in de ingressos e dashboard ao vivo.
-- **[TrAI Questions](https://github.com/Eduardo-Borges18/TrAI-Questions)** – Projeto com **Node** e API da OpenAI, levado ao CoDay no Porto Digital; provas geradas e corrigidas por IA.
-- **[Ecos do Labirinto](https://github.com/4ndrewss/jogo-Ecos-do-Labirinto)** – Jogo desenvolvido em **Linguagem C** focado em lógica e estruturas de dados.
-- **[CRUD Restaurante](https://github.com/4ndrewss/Projeto-Crud-FP)** – Sistema de gestão completo em **Python** integrado com **Firebase**.
+- **[Rota Vital](https://github.com/4ndrewss/Rota-Vital_Threads2)** – API de gestão de bolsas de sangue em **Java + Spring Boot**, com threads e Docker.
+- **[LogiTwin](https://github.com/fernandesceasape-png/TAKEOFF-CESAR-N2---Squad-26)** – Sistema que simula e monitora docas de carga (**Next.js + Node**). Atuei como líder técnico, revisando o código e validando os testes.
+- **[Arena Pernambuco](https://github.com/ArchangelLoer/CESAR_Squad16)** – Plataforma de gestão de eventos com **Java + Spring Boot**, check-in de ingressos e dashboard ao vivo. Fiz o setup do projeto, parte do back-end e a gestão da equipe.
+- **[TrAI Questions](https://github.com/Eduardo-Borges18/TrAI-Questions)** – Plataforma com **Python + Django + React** e API da OpenAI, que gera e corrige provas com IA. Levado ao CoDay no Porto Digital.
