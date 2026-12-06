@@ -1,17 +1,17 @@
 # 👋 Olá, eu me chamo Andrews Queiroz
- 
+
 Sou estudante de **Análise e Desenvolvimento de Sistemas** na **CESAR School**.
- 
-Vindo de uma formação técnica pelo SENAI, sou apaixonado por entender como as coisas funcionam "por baixo do capô". Nesse 3º período aprendi **Java** e passei a construir aplicações full-stack com **Spring Boot**, unindo isso ao que já vinha explorando em Engenharia de Dados.
+
+Vindo de uma formação técnica pelo SENAI, sou apaixonado por entender como as coisas funcionam "por baixo do capô". Nos últimos períodos aprendi **Java** e passei a construir aplicações com **Spring Boot**.
 
 🔭 **O que estou estudando agora:**
 * **Back-End:** Consolidando **Java** e **Spring Boot** no desenvolvimento full-stack.
 * **Linguagens:** Aprimorando lógica com **C** e dominando **Python**.
-* **Dados:** Consultas em **SQL** e manipulação de dados com **PySpark** e **Databricks**.
+* **Banco de dados:** Consultas e modelagem com **SQL**.
 * **Web:** Criando interfaces e conexões com **JavaScript**, **Node**, **HTML** e **CSS**.
 
 🌱 **Meu objetivo:**
-Me tornar um desenvolvedor completo, unindo a organização da Engenharia de Dados com a solidez do Back-End e a criatividade do Desenvolvimento Web.
+Me tornar um desenvolvedor completo, unindo a solidez do Back-End com a criatividade do Desenvolvimento Web.
 
 ---
 
@@ -20,7 +20,7 @@ Me tornar um desenvolvedor completo, unindo a organização da Engenharia de Dad
 * **Linguagens:** Java, C, Python, JavaScript, SQL
 * **Back-End:** Spring Boot, Node
 * **Front-End:** HTML5, CSS3
-* **Dados & Tools:** Git, GitHub, Maven, PySpark, Firebase, VS Code
+* **Ferramentas:** Git, GitHub, Docker, Maven, Firebase, Pandas, PySpark, VS Code
 
 ### 📂 Projetos em destaque
 
